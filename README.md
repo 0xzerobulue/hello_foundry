@@ -68,3 +68,7 @@ $ cast --help
 ## Contributing
 
 Contributions are welcome. Please open an issue before proposing substantial changes and keep each contribution focused.
+
+## Development
+
+Fork the repository, create a focused branch, and run the project's checks before opening a pull request.
