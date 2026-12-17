@@ -72,3 +72,7 @@ Contributions are welcome. Please open an issue before proposing substantial cha
 ## Development
 
 Fork the repository, create a focused branch, and run the project's checks before opening a pull request.
+
+## Pull requests
+
+Describe the motivation for the change, keep the diff focused, and include tests or documentation when behavior changes.
